@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="service_options">
+        <item>-- Sélectionner un Service --</item>
+        <item>Consultation Générale</item>
+        <item>Contrôle Annuel</item>
+        <item>Urgence Dentaire</item>
+        <item>Nettoyage et Détartrage</item>
+        <item>Orthodontie</item>
+    </string-array>
+</resources>

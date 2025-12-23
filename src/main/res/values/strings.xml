@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">gestion_rendez_vous</string>
+    <string name="welcome_message">Bienvenue, %1$s!</string>
+</resources>

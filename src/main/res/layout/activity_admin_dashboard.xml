@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:gravity="center_horizontal"
+    tools:context=".AdminDashboardActivity">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Tableau de Bord Administrateur"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="24dp"/>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_manage_doctors"
+        style="@style/Widget.MaterialComponents.Button.Icon"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Gérer les Docteurs"
+        android:layout_marginBottom="12dp"
+        app:icon="@drawable/ic_medical_services"/>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_manage_availabilities"
+        style="@style/Widget.MaterialComponents.Button.Icon"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Gérer les Disponibilités"
+        android:layout_marginBottom="12dp"
+        app:icon="@drawable/ic_calendar"/>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_view_all_availabilities"
+        style="@style/Widget.MaterialComponents.Button.Icon"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Voir les Disponibilités"
+        android:layout_marginBottom="12dp"
+        app:icon="@drawable/ic_date_range"/>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_view_data_tabs"
+        style="@style/Widget.MaterialComponents.Button.Icon"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Rendez-vous, Patients &amp; Stats"
+        android:layout_marginBottom="24dp"
+        app:icon="@drawable/ic_notes"/>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_admin_logout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Déconnexion"
+        style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+        app:icon="@drawable/ic_check_circle"/>
+
+</LinearLayout>

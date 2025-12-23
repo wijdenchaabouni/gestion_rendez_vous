@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Gestion_rendez_vous"
+        tools:targetApi="31">
+        <activity
+            android:name=".activity_mes_rendez_vous"
+            android:exported="false" />
+        <activity
+            android:name=".activity_edit_profile"
+            android:exported="false" />
+        <activity
+            android:name=".LoginActivity"
+            android:exported="true"
+            android:theme="@style/Theme.Gestion_rendez_vous">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".SignUpActivity"
+            android:exported="false"
+            android:label="Inscription"
+            android:parentActivityName=".LoginActivity" />
+        <activity
+            android:name=".MainActivity"
+            android.parentActivityName=".LoginActivity"
+            android:exported="false"
+            android:label="Accueil" />
+        <activity
+            android:name=".priseActivity"
+            android:exported="false"
+            android:label="Prendre un rendez-vous"
+            android:parentActivityName=".MainActivity" />
+        <activity
+            android:name=".activity_profile"
+            android:exported="false"
+            android:label="Mon Profil"
+            android:parentActivityName=".MainActivity" />
+        <activity
+            android:name=".AdminLogin"
+            android:exported="false"
+            android:label="Connexion Admin"
+            android:parentActivityName=".LoginActivity" />
+        <activity
+            android:name=".AdminDashboardActivity"
+            android:exported="false"
+            android:label="Tableau de bord Admin"
+            android:parentActivityName=".AdminLogin" />
+        <activity
+            android:name=".ManageDoctorsActivity"
+            android:exported="false"
+            android:label="Gérer Docteurs"
+            android:parentActivityName=".AdminDashboardActivity" />
+        <activity
+            android:name=".ManageAvailabilitiesActivity"
+            android:exported="false"
+            android:label="Gérer Disponibilités"
+            android:parentActivityName=".AdminDashboardActivity" />
+        <activity
+            android:name=".AdminViewDataActivity"
+            android:exported="false"
+            android:label="Données Admin"
+            android:parentActivityName=".AdminDashboardActivity" />
+        <activity
+            android:name=".AdminViewAvailabilitiesActivity"
+            android:exported="false"
+            android:label="Vue Disponibilités"
+            android:parentActivityName=".AdminDashboardActivity" />
+    </application>
+
+</manifest>
